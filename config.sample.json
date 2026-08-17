@@ -1,0 +1,5 @@
+{
+  "purity_min": 0.375,
+  "weight_cap_ratio": 1.5,
+  "default_loss_rate": 0.05
+}

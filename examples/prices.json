@@ -1,0 +1,22 @@
+{
+  "prices": [
+    {
+      "store_id": "S001",
+      "price_date": "2026-08-17",
+      "recycle_price_per_gram": 550.00,
+      "new_gold_price_per_gram": 680.00,
+      "labor_fee_per_gram": 30.00,
+      "lock_start": "09:00",
+      "lock_end": "15:00"
+    },
+    {
+      "store_id": "S002",
+      "price_date": "2026-08-17",
+      "recycle_price_per_gram": 560.00,
+      "new_gold_price_per_gram": 690.00,
+      "labor_fee_per_gram": 25.00,
+      "lock_start": "09:30",
+      "lock_end": "15:30"
+    }
+  ]
+}
