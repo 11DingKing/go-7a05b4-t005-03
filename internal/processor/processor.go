@@ -82,7 +82,7 @@ func (p *Processor) processOne(v *validator.Validator, t models.TradeIn, batchID
 			Reason:  fmt.Sprintf("duplicate txn_id %s within batch", t.TxnID),
 		}
 	}
-	seen[t.StoreID] = true
+	seen[t.TxnID] = true
 
 	res := v.Validate(t)
 	item := models.Item{TxnID: t.TxnID, StoreID: t.StoreID, Status: res.Status, Reason: res.Reason}
